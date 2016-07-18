@@ -1,1 +1,0 @@
-[test 2](https://github.com/AlexKlim/autotest-email/wiki/test-2)
